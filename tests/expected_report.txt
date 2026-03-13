@@ -1,0 +1,59 @@
+
+PHP CODE SNIFFER REPORT SUMMARY
+----------------------------------------------------------------------
+FILE                                                  ERRORS  WARNINGS
+----------------------------------------------------------------------
+tests/input/annotation-name.php                       7       0
+tests/input/array_indentation.php                     10      0
+tests/input/arrow-functions-format.php                10      0
+tests/input/assignment-operators.php                  4       0
+tests/input/attributes.php                            15      0
+tests/input/binary_operators.php                      9       0
+tests/input/class-references.php                      10      2
+tests/input/ClassPropertySpacing.php                  2       0
+tests/input/concatenation_spacing.php                 48      0
+tests/input/constants-no-lsb.php                      2       0
+tests/input/constants-var.php                         7       0
+tests/input/ControlStructures.php                     10      0
+tests/input/doc-comment-spacing.php                   9       0
+tests/input/duplicate-assignment-variable.php         1       0
+tests/input/EarlyReturn.php                           1       0
+tests/input/example-class.php                         26      0
+tests/input/ExampleBackedEnum.php                     5       0
+tests/input/Exceptions.php                            1       0
+tests/input/forbidden-comments.php                    14      0
+tests/input/forbidden-functions.php                   6       0
+tests/input/inline_type_hint_assertions.php           10      0
+tests/input/LowCaseTypes.php                          2       0
+tests/input/namespaces-spacing.php                    6       0
+tests/input/negation-operator.php                     2       0
+tests/input/new_with_parentheses.php                  14      0
+tests/input/not_spacing.php                           4       0
+tests/input/null_coalesce_equal_operator.php          1       0
+tests/input/null_coalesce_operator.php                3       0
+tests/input/null_safe_operator.php                    1       0
+tests/input/optimized-functions.php                   1       0
+tests/input/PropertyDeclaration.php                   16      0
+tests/input/return_type_on_closures.php               26      0
+tests/input/return_type_on_methods.php                22      0
+tests/input/semicolon_spacing.php                     3       0
+tests/input/single-line-array-spacing.php             5       0
+tests/input/spread-operator.php                       6       0
+tests/input/string_property_fetch.php                 1       0
+tests/input/strings.php                               1       0
+tests/input/superfluous-naming.php                    10      0
+tests/input/test-case.php                             5       0
+tests/input/trailing_comma_on_array.php               1       0
+tests/input/TrailingCommaOnFunctions.php              6       0
+tests/input/traits-uses.php                           11      0
+tests/input/type-hints.php                            5       0
+tests/input/UnusedVariables.php                       1       0
+tests/input/useless-semicolon.php                     2       0
+tests/input/UselessConditions.php                     1       0
+----------------------------------------------------------------------
+A TOTAL OF 363 ERRORS AND 2 WARNINGS WERE FOUND IN 47 FILES
+----------------------------------------------------------------------
+PHPCBF CAN FIX 298 OF THESE SNIFF VIOLATIONS AUTOMATICALLY
+----------------------------------------------------------------------
+
+

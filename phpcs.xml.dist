@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<ruleset
+    name="PHPCS Coding Standards for doctrine/coding-standards"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="vendor/squizlabs/php_codesniffer/phpcs.xsd"
+>
+    <description>Used by the binaries inside bin/</description>
+
+    <arg name="basepath" value="." />
+    <arg name="extensions" value="php" />
+    <arg name="colors" />
+
+    <!-- Show progress of the run -->
+    <arg value="p" />
+
+    <!--Show sniff codes in all reports -->
+    <arg value="s" />
+
+    <rule ref="Gyro" />
+</ruleset>
