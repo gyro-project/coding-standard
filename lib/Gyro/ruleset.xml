@@ -484,7 +484,7 @@
         <properties>
             <property name="withSpacesAroundOperators" value="no" />
             <property name="withSpacesInsideParentheses" value="no" />
-            <property name="shortNullable" value="no" />
+            <property name="shortNullable" value="yes" />
             <property name="nullPosition" value="last" />
         </properties>
     </rule>

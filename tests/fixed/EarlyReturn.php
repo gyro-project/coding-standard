@@ -15,7 +15,7 @@ class EarlyReturn
         }
     }
 
-    public function foo(): string|null
+    public function foo(): ?string
     {
         foreach ($items as $item) {
             if (! ($item->isItem())) {

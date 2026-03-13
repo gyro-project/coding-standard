@@ -17,8 +17,7 @@ tests/input/constants-var.php                         7       0
 tests/input/ControlStructures.php                     10      0
 tests/input/doc-comment-spacing.php                   9       0
 tests/input/duplicate-assignment-variable.php         1       0
-tests/input/EarlyReturn.php                           1       0
-tests/input/example-class.php                         26      0
+tests/input/example-class.php                         25      0
 tests/input/ExampleBackedEnum.php                     5       0
 tests/input/Exceptions.php                            1       0
 tests/input/forbidden-comments.php                    14      0
@@ -33,7 +32,7 @@ tests/input/null_coalesce_equal_operator.php          1       0
 tests/input/null_coalesce_operator.php                3       0
 tests/input/null_safe_operator.php                    1       0
 tests/input/optimized-functions.php                   1       0
-tests/input/PropertyDeclaration.php                   16      0
+tests/input/PropertyDeclaration.php                   15      0
 tests/input/return_type_on_closures.php               26      0
 tests/input/return_type_on_methods.php                22      0
 tests/input/semicolon_spacing.php                     3       0
@@ -49,11 +48,10 @@ tests/input/traits-uses.php                           11      0
 tests/input/type-hints.php                            5       0
 tests/input/UnusedVariables.php                       1       0
 tests/input/useless-semicolon.php                     2       0
-tests/input/UselessConditions.php                     1       0
 ----------------------------------------------------------------------
-A TOTAL OF 363 ERRORS AND 2 WARNINGS WERE FOUND IN 47 FILES
+A TOTAL OF 359 ERRORS AND 2 WARNINGS WERE FOUND IN 45 FILES
 ----------------------------------------------------------------------
-PHPCBF CAN FIX 298 OF THESE SNIFF VIOLATIONS AUTOMATICALLY
+PHPCBF CAN FIX 294 OF THESE SNIFF VIOLATIONS AUTOMATICALLY
 ----------------------------------------------------------------------
 
 

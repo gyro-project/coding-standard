@@ -48,7 +48,7 @@ class Example extends ParentClass implements \IteratorAggregate
     /**
      * Description
      */
-    public function getFoo(): int|null
+    public function getFoo(): ?int
     {
         return $this->foo;
     }
