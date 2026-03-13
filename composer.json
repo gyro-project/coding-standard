@@ -1,9 +1,9 @@
 {
-    "name": "doctrine/coding-standard",
+    "name": "gyro/coding-standard",
     "type": "phpcodesniffer-standard",
-    "description": "The Doctrine Coding Standard is a set of PHPCS rules applied to all Doctrine projects.",
+    "description": "The Gyro Coding Standard is a set of PHPCS rules applied to all Gyro and Tideways projects.",
     "keywords": [
-        "doctrine",
+        "gyro",
         "coding",
         "standard",
         "dev",
@@ -15,14 +15,13 @@
         "sniffs",
         "checks"
     ],
-    "homepage": "https://www.doctrine-project.org/projects/coding-standard.html",
+    "homepage": "https://www.gyro-project.com",
     "license": "MIT",
     "authors": [
-        {"name": "Benjamin Eberlei", "email": "kontakt@beberlei.de"},
-        {"name": "Steve Müller", "email": "st.mueller@dzh-online.de"}
+        {"name": "Benjamin Eberlei", "email": "kontakt@beberlei.de"}
     ],
     "require": {
-        "php": "^7.4 || ^8.0",
+        "php": "^8.0",
         "dealerdirect/phpcodesniffer-composer-installer": "^0.6.2 || ^0.7 || ^1.0.0",
         "slevomat/coding-standard": "^8.23",
         "squizlabs/php_codesniffer": "^4"
