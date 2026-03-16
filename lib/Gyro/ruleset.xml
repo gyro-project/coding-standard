@@ -1,10 +1,10 @@
 <?xml version="1.0"?>
 <ruleset
-    name="Doctrine"
+    name="Gyro"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:noNamespaceSchemaLocation="../../vendor/squizlabs/php_codesniffer/phpcs.xsd"
 >
-    <description>The Doctrine coding standard.</description>
+    <description>The Gyro coding standard.</description>
 
     <!-- Import PSR-12 coding standard (base) -->
     <rule ref="PSR12">
