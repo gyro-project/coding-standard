@@ -47,7 +47,7 @@ jobs:
       - name: "Lint XML configuration files"
         uses: "./.docker/validate-against-schema"
         with:
-          args: "xmllint --noout --schema vendor/squizlabs/php_codesniffer/phpcs.xsd lib/Doctrine/ruleset.xml"
+          args: "xmllint --noout --schema vendor/squizlabs/php_codesniffer/phpcs.xsd lib/Gyro/ruleset.xml"
 
   test-report:
     name: "Test report"
