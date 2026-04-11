@@ -35,6 +35,8 @@
     <!-- PHP 8.4 property hook-aware replacement for PSR2.Classes.PropertyDeclaration.Multiple
          and PSR2.Classes.PropertyDeclaration.ScopeMissing -->
     <rule ref="Gyro.Classes.PropertyDeclaration"/>
+    <!-- Require property hook bodies (get/set) to span multiple lines -->
+    <rule ref="Gyro.Classes.PropertyHookSpacing"/>
 
     <!-- Force array element indentation with 4 spaces -->
     <rule ref="Generic.Arrays.ArrayIndent"/>

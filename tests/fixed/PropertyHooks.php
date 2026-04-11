@@ -33,4 +33,13 @@ class PropertyHooks
             $this->number = $value - 1;
         }
     }
+
+    public int $oneline {
+        get {
+            return $this->oneline + 1;
+        }
+        set(int $value) {
+            $this->oneline = $value - 1;
+        }
+    }
 }
