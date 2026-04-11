@@ -25,7 +25,18 @@
         <exclude name="PSR2.ControlStructures.ControlStructureSpacing.SpacingAfterOpenBrace"/>
         <exclude name="PSR12.ControlStructures.ControlStructureSpacing.CloseParenthesisLine"/>
         <exclude name="PSR12.ControlStructures.ControlStructureSpacing.FirstExpressionLine"/>
+        <!-- replaced by Gyro.Classes.PropertyDeclaration which supports PHP 8.4 property hooks -->
+        <exclude name="PSR2.Classes.PropertyDeclaration.Multiple"/>
+        <exclude name="PSR2.Classes.PropertyDeclaration.ScopeMissing"/>
+        <!-- covered by SlevomatCodingStandard.Classes.PropertyDeclaration; PSR2 produces false
+             positives inside hook bodies by treating T_STRING function names as type tokens -->
+        <exclude name="PSR2.Classes.PropertyDeclaration.SpacingAfterType"/>
     </rule>
+    <!-- PHP 8.4 property hook-aware replacement for PSR2.Classes.PropertyDeclaration.Multiple
+         and PSR2.Classes.PropertyDeclaration.ScopeMissing -->
+    <rule ref="Gyro.Classes.PropertyDeclaration"/>
+    <!-- Require property hook bodies (get/set) to span multiple lines -->
+    <rule ref="Gyro.Classes.PropertyHookSpacing"/>
 
     <!-- Force array element indentation with 4 spaces -->
     <rule ref="Generic.Arrays.ArrayIndent"/>
@@ -592,8 +603,8 @@
     <rule ref="Squiz.PHP.InnerFunctions"/>
     <!-- Require PHP function calls in lowercase -->
     <rule ref="Squiz.PHP.LowercasePHPFunctions"/>
-    <!-- Forbid dead code -->
-    <rule ref="Squiz.PHP.NonExecutableCode"/>
+    <!-- Forbid dead code (PHP 8.4 property hook-aware version of Squiz.PHP.NonExecutableCode) -->
+    <rule ref="Gyro.PHP.NonExecutableCode"/>
     <!-- Forbid `$this` inside static function -->
     <rule ref="Squiz.Scope.StaticThisUsage"/>
     <!-- Force whitespace before and after concatenation -->

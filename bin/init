@@ -2,4 +2,4 @@
 
 . bin/patch-file
 
-if [ -f "$PATCH_FILE" ]; then git apply "$PATCH_FILE" ; fi
+if [ -f "$PATCH_FILE" ]; then git apply --allow-empty "$PATCH_FILE" ; fi

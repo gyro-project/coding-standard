@@ -4,4 +4,4 @@
 
 rm -f phpcs.log
 rm -rf tests/input2/
-if [ -f "$PATCH_FILE" ]; then git apply -R "$PATCH_FILE" ; fi
+if [ -f "$PATCH_FILE" ]; then git apply --allow-empty -R "$PATCH_FILE" ; fi
