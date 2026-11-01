@@ -266,8 +266,10 @@
             </property>
         </properties>
     </rule>
-    <!-- Report invalid format of inline phpDocs with @var -->
-    <rule ref="SlevomatCodingStandard.Commenting.InlineDocCommentDeclaration"/>
+    <!-- Report invalid format of inline phpDocs with @var.
+         Replaced by Gyro.Commenting.InlineDocCommentDeclaration, which also recognises PHP 8.4
+         asymmetric visibility (`private(set) array $x`) as a property declaration. -->
+    <rule ref="Gyro.Commenting.InlineDocCommentDeclaration"/>
     <!-- Forbid assignments in conditions -->
     <rule ref="SlevomatCodingStandard.ControlStructures.AssignmentInCondition"/>
     <!-- Require consistent spacing for block structures -->
